@@ -1,0 +1,40 @@
+body {
+  background-color: #f0f0f0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+}
+header {
+    background-color: rgba(29, 146, 107, 0.459);
+}
+
+nav{
+  background-color: rgb(72, 203, 212);
+}
+
+main{
+  background-color: rgb(185, 136, 193);
+  font-size: 17px;
+}
+
+footer{
+  background-color: rgba(203, 178, 147, 0.941);  
+}
+
+li {
+  display: inline-block;
+  width: 25%;              
+  font-size: 16px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-size: 40px;
+  color: rgb(55, 55, 170);
+  text-align: center;
+}
+
+p {
+  line-height: 1.2;
+  color: #333;
+}
